@@ -13,4 +13,4 @@ app.listen(PORT, (blad) => {
         return;
     }
     console.log(`Serwer działa: http://localhost:${PORT}`);
-})
+});
