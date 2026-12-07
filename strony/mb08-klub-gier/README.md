@@ -11,6 +11,12 @@ W folderze projektu zainstaluj zależności:
 npm install
 ```
 
+Następnie:
+
+```bash
+npm start
+```
+
 Następnie otwórz plik `index.html` w przeglądarce.
 
 ## Struktura projektu
